@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@media (max-width: 790px) {
+  .form p {
+    font-size:medium;
+
+  }
+  .message {
+    font-size: medium;
+  }
+  .passheading {
+    font-size: xx-large;
+  }
+}
+
+
+@media (max-width: 590px) {
+  .form p {
+    font-size:x-small;
+  }
+  .message {
+    font-size: small;
+  }
+}
+
+
+
+
+@media (max-width: 492px) {
+  .form .usernameform {
+    width: 50%;
+    font-size: small;
+    font-style:normal;
+    padding: 2px;
+    padding-left: 5px;
+    
+  }
+
+  .message {
+    font-size: small;
+  }
+  .form .passwordform {
+    width: 50%;
+    font-size: small;
+    font-style:normal;
+    padding: 2px;
+    padding-left: 5px;
+  }
+  .form .webform {
+    width: 50%;font-size: small;
+    font-style:normal;
+    padding: 2px;
+    padding-left: 5px;
+  }
+}
+
+@media (max-width : 1250px) {
+  .table12 thead {
+    padding: 0px 12px;
+  }
+  .table12 tr,td,th {
+    padding: 1px 10px;
+
+
+    text-align: left;
+
+  }
+  .table12 {
+    width: 70vw;
+  }
+}
+
+@media (max-width : 620px) {
+  .table12 tr,td,th,thead {
+    border: 1px solid black;
+    padding: 1px 5px;
+  
+
+  }
+}
+
+@media (max-width:560px) {
+  .table12 td,tr,tbody,thead,th {
+    border:none;
+    display:block;
+    margin-bottom: 10px;
+    padding: 10px;
+  }
+}
+
+@media (max-width:450px) {
+  .email,.password, .username,.revrev  {
+    width: 50vw;
+  }
+  .sides {
+    font-size: medium;
+    margin-right: 1px;
+  }
+  .addbutton {
+    padding: 8px;
+  }
+}
+
+
+@media (max-width:700px) {
+  .reviews {
+    justify-content: left;
+    
+  }
+  .reviewbox {
+    position: relative;
+    
+  }
+}
